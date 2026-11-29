@@ -498,6 +498,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Foxit](https://www.saasradar.fr/en/foxit) - The full-featured PDF editor, an affordable Acrobat alternative. `Paid from $10.99/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Odoo](https://www.saasradar.fr/en/odoo) - The open source business suite: CRM, sales, accounting, inventory, HR and projects under one subscription. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [OnePageCRM](https://www.saasradar.fr/en/onepagecrm) - The action-oriented sales CRM, simple and fast. `Paid from $13.50/user/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
+- [Autyka](https://www.saasradar.fr/en/autyka) - Used-car management software for dealers, from stock to the police register. `Paid from €14/month excl. VAT` `⭐ 6/10` `🆓 Trial`.
 - [Inklura](https://www.saasradar.fr/en/inklura) - The French modular management suite, from CRM to point of sale, sold by product and by tier. `Paid from €4/month per employee excl. VAT (HR), €9 for projects and documents` `⭐ 6/10` `🇪🇺 GDPR`.
 - [Team Pulse](https://www.saasradar.fr/en/team-pulse) - The project and CRM workspace, publisher hard to verify. `Freemium` `⭐ 5/10`.
 
@@ -524,4 +525,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **441** · Categories: **17** · Last updated: **November 28, 2026**
+Total tools: **442** · Categories: **17** · Last updated: **November 29, 2026**

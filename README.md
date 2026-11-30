@@ -409,6 +409,8 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Trello](https://www.saasradar.fr/en/trello) - Atlassian's simple, visual Kanban boards. `Freemium` `⭐ 8/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Whaller](https://www.saasradar.fr/en/whaller) - The French enterprise social network with sovereign hosting. `Freemium` `⭐ 8/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Wrike](https://www.saasradar.fr/en/wrike) - The project management platform for teams and enterprises. `Freemium` `⭐ 8/10` `🇪🇺 GDPR` `🆓 Trial`.
+- [Yousign](https://www.saasradar.fr/en/yousign) - Yousign is now Youtrust: name change dates, current pricing and what stays the same. `Freemium` `⭐ 8/10` `🇪🇺 GDPR` `🆓 Trial`.
+- [Youtrust](https://www.saasradar.fr/en/youtrust) - France's electronic signature platform, formerly Yousign. `Freemium` `⭐ 8/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Zoho Invoice](https://www.saasradar.fr/en/zoho-invoice) - Free invoicing for freelancers and small businesses. `Free` `⭐ 8/10` `🇪🇺 GDPR`.
 - [Zoom](https://www.saasradar.fr/en/zoom) - The consumer video calling app turned meeting platform. `Freemium` `⭐ 8/10` `🇪🇺 GDPR`.
 - [Zotero](https://www.saasradar.fr/en/zotero) - The open-source, free reference management tool. `Freemium` `⭐ 8/10` `🇪🇺 GDPR`.
@@ -525,4 +527,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **442** · Categories: **17** · Last updated: **November 29, 2026**
+Total tools: **444** · Categories: **17** · Last updated: **November 30, 2026**

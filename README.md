@@ -101,6 +101,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Happia](https://www.saasradar.fr/en/happia) - The French GEO tool to measure and improve a business's visibility in AI answers. `Paid from €79/month excl. VAT` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [ImmoAI](https://www.saasradar.fr/en/immoai) - AI-powered rental investment analysis. `Freemium` `⭐ 6/10` `🆓 Trial`.
 - [Leader Leads](https://www.saasradar.fr/en/leader-leads) - The mobile CRM that captures calls, notes, and follow-ups from your phone. `Freemium` `⭐ 6/10` `🆓 Trial`.
+- [Ostrata](https://www.saasradar.fr/en/ostrata) - The Paris-based free-schema CRM, driven by a conversational AI and connected to Claude through MCP. `Paid from €17.10/seat/month excl. VAT, billed annually` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Otterly.AI](https://www.saasradar.fr/en/otterly-ai) - Entry-priced AI visibility tracking: your brands and competitors in ChatGPT, Gemini, Perplexity and AI Overviews. `Paid from €29/month` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Profound](https://www.saasradar.fr/en/profound) - The enterprise AI visibility platform, with ten engines tracked, marketing agents and AI agent traffic analytics. `Custom pricing` `⭐ 6/10`.
 - [VODOKIA](https://www.saasradar.fr/en/vodokia) - The voice-driven management assistant for tradespeople: quotes, Factur-X invoices and payment reminders. `Paid from €27/month` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
@@ -283,6 +284,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Amazon Marketing Cloud](https://www.saasradar.fr/en/amazon-marketing-cloud) - The secure, privacy-safe analytics warehouse for Amazon campaigns. `Custom pricing` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Amazon SES](https://www.saasradar.fr/en/amazon-ses) - Amazon Web Services' low-cost email sending service. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
 - [BetterPic](https://www.saasradar.fr/en/betterpic) - Professional AI-generated profile photos in 4K. `Paid from $35` `⭐ 7/10` `🇪🇺 GDPR`.
+- [Brand24](https://www.saasradar.fr/en/brand24) - Brand monitoring and social listening, built in Europe. `Paid` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Campaign Monitor](https://www.saasradar.fr/en/campaign-monitor) - Polished email marketing for brands and agencies. `Paid from $13/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Cap](https://www.saasradar.fr/en/cap) - Open source screen recording, an alternative to Loom. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
 - [CodeTwo](https://www.saasradar.fr/en/codetwo) - Centralized email signatures for Microsoft 365, in a single plan with every feature included. `Paid from $1.11/user/month (100 users)` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
@@ -527,4 +529,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **444** · Categories: **17** · Last updated: **November 30, 2026**
+Total tools: **446** · Categories: **17** · Last updated: **December 2, 2026**

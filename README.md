@@ -468,6 +468,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Wispr Flow](https://www.saasradar.fr/en/wispr-flow) - The AI voice dictation that writes into any app. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [WP Job Manager](https://www.saasradar.fr/en/wp-job-manager) - The WordPress plugin for building a job listings site. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
 - [ChatGPT Agent (ex-Operator)](https://www.saasradar.fr/en/openai-operator) - OpenAI's browser agent, now folded into ChatGPT Agent. `Paid from $20/month (via ChatGPT Plus)` `⭐ 6/10` `🇪🇺 GDPR`.
+- [Cowork](https://www.saasradar.fr/en/cowork-app) - The Rennes-based management software for shared spaces: booking, payment, smart locks, and subscriptions. `Freemium` `⭐ 6/10` `🇪🇺 GDPR`.
 - [Leavo](https://www.saasradar.fr/en/leavo) - Leave and time management for teams. `Paid from $448/year` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Ma Formaliste](https://www.saasradar.fr/en/ma-formaliste) - Business legal formalities online, in France. `Custom pricing` `⭐ 6/10` `🇪🇺 GDPR`.
 - [Modge](https://www.saasradar.fr/en/modge) - Time tracking and workstation monitoring, at $4 per seat. `Paid from $4/user/month (annual commitment)` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
@@ -529,4 +530,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **446** · Categories: **17** · Last updated: **December 2, 2026**
+Total tools: **447** · Categories: **17** · Last updated: **December 3, 2026**

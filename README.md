@@ -302,6 +302,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Hector](https://www.saasradar.fr/en/hector) - AI-driven optimization for Amazon advertising. `Custom pricing` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Iconosquare](https://www.saasradar.fr/en/iconosquare) - The social media management platform built around analytics: stats, scheduling, reports and listening. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Instantly](https://www.saasradar.fr/en/instantly) - Cold email at scale. `Paid from $37/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
+- [Instapage](https://www.saasradar.fr/en/instapage) - Ad landing pages and conversion testing for acquisition teams. `Paid` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Interact](https://www.saasradar.fr/en/interact) - The interactive quiz builder for capturing leads. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Kartra](https://www.saasradar.fr/en/kartra) - The all-in-one platform for selling online. `Paid from $59/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Kaspr](https://www.saasradar.fr/en/kaspr) - The French LinkedIn extension that finds prospects' emails and phone numbers. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
@@ -530,4 +531,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **447** · Categories: **17** · Last updated: **December 3, 2026**
+Total tools: **448** · Categories: **17** · Last updated: **December 4, 2026**

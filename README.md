@@ -104,6 +104,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Ostrata](https://www.saasradar.fr/en/ostrata) - The Paris-based free-schema CRM, driven by a conversational AI and connected to Claude through MCP. `Paid from €17.10/seat/month excl. VAT, billed annually` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Otterly.AI](https://www.saasradar.fr/en/otterly-ai) - Entry-priced AI visibility tracking: your brands and competitors in ChatGPT, Gemini, Perplexity and AI Overviews. `Paid from €29/month` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Profound](https://www.saasradar.fr/en/profound) - The enterprise AI visibility platform, with ten engines tracked, marketing agents and AI agent traffic analytics. `Custom pricing` `⭐ 6/10`.
+- [Telenow](https://www.saasradar.fr/en/telenow) - AI voice agents that answer and place calls, designed first for India. `Paid` `⭐ 6/10` `🆓 Trial`.
 - [VODOKIA](https://www.saasradar.fr/en/vodokia) - The voice-driven management assistant for tradespeople: quotes, Factur-X invoices and payment reminders. `Paid from €27/month` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Sora](https://www.saasradar.fr/en/sora) - OpenAI's AI video generator, now built into ChatGPT. `Freemium` `⭐ 5/10` `🇪🇺 GDPR` `🆓 Trial`.
 
@@ -531,4 +532,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **448** · Categories: **17** · Last updated: **December 4, 2026**
+Total tools: **449** · Categories: **17** · Last updated: **December 5, 2026**

@@ -167,6 +167,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Google Cloud](https://www.saasradar.fr/en/google-cloud) - Google's cloud platform, from compute to AI and data. `Custom pricing` `⭐ 8/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Jetpack](https://www.saasradar.fr/en/jetpack) - The security, backup, and performance suite for WordPress. `Freemium` `⭐ 8/10` `🇪🇺 GDPR`.
 - [Kubernetes](https://www.saasradar.fr/en/kubernetes) - The standard container orchestrator for the cloud. `Free` `⭐ 8/10` `🇪🇺 GDPR`.
+- [Netlify](https://www.saasradar.fr/en/netlify) - Host and deploy your front-end sites. `Freemium` `⭐ 8/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Next.js](https://www.saasradar.fr/en/nextjs) - The React framework for production, by Vercel. `Free` `⭐ 8/10` `🇪🇺 GDPR`.
 - [Node.js](https://www.saasradar.fr/en/nodejs) - The open source JavaScript runtime for the server. `Free` `⭐ 8/10` `🇪🇺 GDPR`.
 - [npm](https://www.saasradar.fr/en/npm) - The package manager of the JavaScript ecosystem. `Freemium` `⭐ 8/10` `🇪🇺 GDPR`.
@@ -532,4 +533,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **449** · Categories: **17** · Last updated: **December 5, 2026**
+Total tools: **450** · Categories: **17** · Last updated: **December 6, 2026**

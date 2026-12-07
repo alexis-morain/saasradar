@@ -78,6 +78,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Joiin](https://www.saasradar.fr/en/joiin) - Multi-entity financial consolidation, no spreadsheets. `Paid from $28/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [KrispCall](https://www.saasradar.fr/en/krispcall) - Cloud phone system for sales and support teams. `Paid from $12/month` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Le Scribe Audio](https://www.saasradar.fr/en/le-scribe-audio) - AI audio and video transcription, with editable Word export and storage in France. `Paid` `⭐ 7/10` `🇪🇺 GDPR`.
+- [Liflio AI](https://www.saasradar.fr/en/liflio-ai) - The Bordeaux platform that turns a product photo into flyers, posts and promotions for shops. `Paid from €29/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Littlebird](https://www.saasradar.fr/en/littlebird) - The personal AI assistant that follows your work in context. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Meet by IAxion](https://www.saasradar.fr/en/meet-by-iaxion) - AI-transcribed and corrected meetings. `Paid` `⭐ 7/10`.
 - [MimikFlow](https://www.saasradar.fr/en/mimikflow) - An AI LinkedIn prospecting agent that follows up with prospects and books meetings. `Paid from €49/month incl. VAT` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
@@ -533,4 +534,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **450** · Categories: **17** · Last updated: **December 6, 2026**
+Total tools: **451** · Categories: **17** · Last updated: **December 7, 2026**

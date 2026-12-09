@@ -452,6 +452,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Zoho CRM](https://www.saasradar.fr/en/zoho-crm) - The complete, affordable CRM from the Zoho suite. `Freemium` `⭐ 8/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Amazon Ads](https://www.saasradar.fr/en/amazon-ads) - Amazon's advertising network, closest to the act of purchase. `Custom pricing` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Amazon DSP](https://www.saasradar.fr/en/amazon-dsp) - Amazon's programmatic buying platform, on and off the marketplace. `Custom pricing` `⭐ 7/10` `🇪🇺 GDPR`.
+- [BlooTrue](https://www.saasradar.fr/en/blootrue) - Customer review widgets with no view cap, from a free plan to $29 per month. `Freemium` `⭐ 7/10`.
 - [CodeTwo](https://www.saasradar.fr/en/codetwo) - Centralized email signatures for Microsoft 365, in a single plan with every feature included. `Paid from $1.11/user/month (100 users)` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Eventozor](https://www.saasradar.fr/en/eventozor) - French platform for registrations, ticketing, and QR badges for professional events. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Exclaimer](https://www.saasradar.fr/en/exclaimer) - British email signature software for Microsoft 365 and Google Workspace, in three tiers. `Paid from €0.85/user/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
@@ -494,6 +495,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Jibble](https://www.saasradar.fr/en/jibble) - The free online time clock for unlimited employees, on mobile, web, and kiosk. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Lucca](https://www.saasradar.fr/en/lucca) - Modular French HR suite: absences, time, HR file, expenses, talent and pay data. `Paid from €0.61/team member/month excl. VAT` `⭐ 7/10` `🇪🇺 GDPR`.
 - [OnePageCRM](https://www.saasradar.fr/en/onepagecrm) - The action-oriented sales CRM, simple and fast. `Paid from $13.50/user/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
+- [RDVizy](https://www.saasradar.fr/en/rdvizy) - A professional page and online booking for freelancers, on a single annual price. `Paid from €59/year excl. VAT` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Readwise](https://www.saasradar.fr/en/readwise) - The tool that captures and resurfaces your reading highlights. `Paid from $8/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Sabre](https://www.saasradar.fr/en/sabre) - The American travel distribution system and technology. `Custom pricing` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Tomatoes.run](https://www.saasradar.fr/en/tomatoes) - One email address per service, hosted in France, with no aliases to create. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
@@ -539,4 +541,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **452** · Categories: **18** · Last updated: **December 8, 2026**
+Total tools: **454** · Categories: **18** · Last updated: **December 9, 2026**

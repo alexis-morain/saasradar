@@ -67,6 +67,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Atria](https://www.saasradar.fr/en/atria) - The Meta and TikTok ad library, read by AI. `Freemium` `⭐ 7/10` `🆓 Trial`.
 - [AWS](https://www.saasradar.fr/en/aws) - The most complete cloud on the market, by Amazon. `Custom pricing` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Brand24](https://www.saasradar.fr/en/brand24) - Brand monitoring and social listening, built in Europe. `Paid` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
+- [Browse AI](https://www.saasradar.fr/en/browse-ai) - Web scraping without code, built by recording your clicks. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Cap](https://www.saasradar.fr/en/cap) - Open source screen recording, an alternative to Loom. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Convert Experiences](https://www.saasradar.fr/en/convert-insights) - The A/B testing and conversion rate optimization platform. `Paid from $199/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [DashThis](https://www.saasradar.fr/en/dashthis) - Automated marketing dashboards. `Paid from $44/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
@@ -541,4 +542,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **454** · Categories: **18** · Last updated: **December 9, 2026**
+Total tools: **455** · Categories: **18** · Last updated: **December 10, 2026**

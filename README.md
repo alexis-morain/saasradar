@@ -141,6 +141,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Zapier](https://www.saasradar.fr/en/zapier) - No-code automation across more than 7,000 apps. `Freemium` `⭐ 8/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Abby](https://www.saasradar.fr/en/abby) - All-in-one management for France's micro-entrepreneurs. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Aidoo](https://www.saasradar.fr/en/aidoo) - The French MCP connector that links Claude and ChatGPT to Odoo to run the ERP in plain language. `Paid from €17/user/month excl. VAT, billed annually` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
+- [API.market](https://www.saasradar.fr/en/api-market) - An API and AI model marketplace, with a single MCP server for agents. `Freemium` `⭐ 7/10`.
 - [Attio](https://www.saasradar.fr/en/attio) - The next-generation CRM, flexible and AI-driven. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Bold Desk](https://www.saasradar.fr/en/bold-desk) - Syncfusion's customer support software. `Paid from $99/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Buzz.ai](https://www.saasradar.fr/en/buzz-ai) - AI powered multichannel sales engagement. `Freemium` `⭐ 7/10` `🆓 Trial`.
@@ -542,4 +543,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **455** · Categories: **18** · Last updated: **December 10, 2026**
+Total tools: **456** · Categories: **18** · Last updated: **December 11, 2026**

@@ -87,6 +87,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Sprout Social](https://www.saasradar.fr/en/sprout-social) - The US social media management platform for teams, from publishing to listening. `Paid from $79/user/month` `⭐ 7/10` `🆓 Trial`.
 - [WhatConverts](https://www.saasradar.fr/en/whatconverts) - Lead tracking and attribution for agencies and marketers. `Paid from $30/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Algomo](https://www.saasradar.fr/en/algomo) - Visitor identification and B2B outbound prospecting. `Paid from $200/month` `⭐ 6/10` `🇪🇺 GDPR`.
+- [Audit by BIW](https://www.saasradar.fr/en/audit-by-biw) - SEO and AI GEO audits in French, paid by usage in credits rather than by subscription. `Freemium` `⭐ 6/10`.
 - [Diginius](https://www.saasradar.fr/en/diginius) - Multichannel marketing analytics for agencies and businesses. `Paid from $75/month` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Hootsuite](https://www.saasradar.fr/en/hootsuite) - The social media suite for large organisations, priced accordingly. `Paid from €99/user/month (annual)` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [ImmoAI](https://www.saasradar.fr/en/immoai) - AI-powered rental investment analysis. `Freemium` `⭐ 6/10` `🆓 Trial`.
@@ -265,6 +266,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Beehiiv](https://www.saasradar.fr/en/beehiv) - The newsletter platform built for growth. `Freemium` `⭐ 8/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Canva](https://www.saasradar.fr/en/canva) - Graphic design online, accessible to everyone. `Freemium` `⭐ 8/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [ChatGPT](https://www.saasradar.fr/en/chatgpt) - OpenAI's conversational AI assistant. `Freemium` `⭐ 8/10` `🇪🇺 GDPR`.
+- [Descript](https://www.saasradar.fr/en/descript) - Edit video by editing text. `Freemium` `⭐ 8/10` `🇪🇺 GDPR`.
 - [ElevenLabs](https://www.saasradar.fr/en/elevenlabs) - AI voice synthesis, voice cloning, and dubbing. `Freemium` `⭐ 8/10` `🇪🇺 GDPR`.
 - [Fiverr](https://www.saasradar.fr/en/fiverr) - The global marketplace for freelance services. `Free` `⭐ 8/10` `🇪🇺 GDPR`.
 - [Flux](https://www.saasradar.fr/en/flux) - The image generation model from Black Forest Labs. `Freemium` `⭐ 8/10` `🇪🇺 GDPR` `🆓 Trial`.
@@ -360,6 +362,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Babel](https://www.saasradar.fr/en/babel) - The JavaScript compiler that translates modern code for all browsers. `Free` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Bitbucket](https://www.saasradar.fr/en/bitbucket) - Atlassian's Git repository hosting, integrated with Jira. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [cloro](https://www.saasradar.fr/en/cloro) - One API for Google and the AI answer engines. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
+- [ConnectPay](https://www.saasradar.fr/en/connectpay) - Lithuanian electronic money institution: IBAN accounts, payments and cards that plug in through an API. `Custom pricing` `⭐ 7/10`.
 - [Easypanel](https://www.saasradar.fr/en/easypanel) - A self-hosted web panel to deploy applications and databases on your own servers. `Freemium` `⭐ 7/10`.
 - [Helm](https://www.saasradar.fr/en/helm) - The package manager for Kubernetes. `Free` `⭐ 7/10` `🇪🇺 GDPR`.
 - [InMotion Hosting](https://www.saasradar.fr/en/inmotion-hosting) - Managed web and VPS hosting for professionals. `Paid from $2.75/month` `⭐ 7/10` `🇪🇺 GDPR`.
@@ -544,4 +547,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **457** · Categories: **18** · Last updated: **December 13, 2026**
+Total tools: **460** · Categories: **18** · Last updated: **December 15, 2026**

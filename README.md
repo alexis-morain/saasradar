@@ -291,6 +291,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Anara](https://www.saasradar.fr/en/anara) - The AI research assistant that reads your PDFs and cites its sources. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
 - [AudioCleaner AI](https://www.saasradar.fr/en/audio-cleaner) - An online service that removes background noise, echo and silences from an audio or video file. `Freemium` `⭐ 7/10`.
 - [BetterPic](https://www.saasradar.fr/en/betterpic) - Professional AI-generated profile photos in 4K. `Paid from $35` `⭐ 7/10` `🇪🇺 GDPR`.
+- [Castmagic](https://www.saasradar.fr/en/castmagic) - One recording in, a stack of publish-ready content out. `Paid from $19/month (annual commitment)` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Foxit](https://www.saasradar.fr/en/foxit) - The full-featured PDF editor, an affordable Acrobat alternative. `Paid from $10.99/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Frase](https://www.saasradar.fr/en/frase) - The AI-assisted SEO writing tool. `Paid from $39/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Le Scribe Audio](https://www.saasradar.fr/en/le-scribe-audio) - AI audio and video transcription, with editable Word export and storage in France. `Paid` `⭐ 7/10` `🇪🇺 GDPR`.
@@ -547,4 +548,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **460** · Categories: **18** · Last updated: **December 15, 2026**
+Total tools: **461** · Categories: **18** · Last updated: **December 16, 2026**

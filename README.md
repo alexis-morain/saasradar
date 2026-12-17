@@ -429,6 +429,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Shine](https://www.saasradar.fr/en/shine) - The French neobank for freelancers and small businesses. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Tolteck](https://www.saasradar.fr/en/tolteck) - Quotes and invoices for building trade professionals, one flat price. `Paid from €19/month excl. VAT` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Agicap](https://www.saasradar.fr/en/agicap) - Cash flow management for mid-market companies, quote-only pricing. `Custom pricing` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
+- [Contaro](https://www.saasradar.fr/en/contaro) - The Austrian invoicing and accounting software for freelancers, with an AI assistant. `Freemium` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Escrow.com](https://www.saasradar.fr/en/escrow-com) - The secure payment escrow service for transactions. `Custom pricing` `⭐ 6/10` `🇪🇺 GDPR`.
 - [Inklura](https://www.saasradar.fr/en/inklura) - The French modular management suite, from CRM to point of sale, sold by product and by tier. `Paid from €4/month per employee excl. VAT (HR), €9 for projects and documents` `⭐ 6/10` `🇪🇺 GDPR`.
 - [Popay](https://www.saasradar.fr/en/popay) - The payroll management software platform. `Custom pricing` `⭐ 6/10`.
@@ -548,4 +549,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **461** · Categories: **18** · Last updated: **December 16, 2026**
+Total tools: **462** · Categories: **18** · Last updated: **December 17, 2026**

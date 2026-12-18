@@ -75,6 +75,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Geo Targetly](https://www.saasradar.fr/en/geo-targetly) - Web geo-targeting: content and redirects by country. `Paid from $12/month` `⭐ 7/10` `🆓 Trial`.
 - [Hector](https://www.saasradar.fr/en/hector) - AI-driven optimization for Amazon advertising. `Custom pricing` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Iconosquare](https://www.saasradar.fr/en/iconosquare) - The social media management platform built around analytics: stats, scheduling, reports and listening. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
+- [Leadfeeder](https://www.saasradar.fr/en/leadfeeder) - See which companies visit your website. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [LinkMiner](https://www.saasradar.fr/en/linkminer) - Simple backlink analysis, by Mangools. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [NocoDB](https://www.saasradar.fr/en/nocodb) - The open-source Airtable alternative, self-hostable. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Qlik](https://www.saasradar.fr/en/qlik) - The business intelligence and data integration platform. `Custom pricing` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
@@ -549,4 +550,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **462** · Categories: **18** · Last updated: **December 17, 2026**
+Total tools: **463** · Categories: **18** · Last updated: **December 18, 2026**

@@ -520,6 +520,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Microsoft Project](https://www.saasradar.fr/en/microsoft-project) - Microsoft's long-standing project management software. `Paid from $10/user/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Microsoft To Do](https://www.saasradar.fr/en/microsoft-to-do) - Microsoft's free to-do list, synced with Outlook and Teams. `Free` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Otilus](https://www.saasradar.fr/en/otilus) - The French project management software, hosted in France, with Kanban, Gantt, and scenarios. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
+- [GrantCue](https://www.saasradar.fr/en/grantcue) - American grant search and tracking software, with AI, for nonprofits, labs, and startups. `Freemium` `⭐ 6/10` `🆓 Trial`.
 
 ## Sales & CRM
 
@@ -550,4 +551,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **463** · Categories: **18** · Last updated: **December 18, 2026**
+Total tools: **464** · Categories: **18** · Last updated: **December 19, 2026**

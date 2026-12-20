@@ -398,6 +398,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Payoneer](https://www.saasradar.fr/en/payoneer) - Cross-border payments for freelancers and businesses. `Custom pricing` `⭐ 7/10` `🇪🇺 GDPR`.
 - [PayPal](https://www.saasradar.fr/en/paypal) - The online payment service and long-standing digital wallet. `Custom pricing` `⭐ 7/10` `🇪🇺 GDPR`.
 - [PrestaShop](https://www.saasradar.fr/en/prestashop) - The French open-source e-commerce solution. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
+- [Sendcloud](https://www.saasradar.fr/en/sendcloud) - Shipping platform for e-commerce merchants. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Simplybook.me](https://www.saasradar.fr/en/simplybook-me) - Online booking software for service providers. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Squarespace](https://www.saasradar.fr/en/squarespace) - The all-in-one design-focused website builder. `Paid from $16/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Upfluence](https://www.saasradar.fr/en/upfluence) - The influencer marketing platform for D2C brands. `Custom pricing` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
@@ -551,4 +552,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **464** · Categories: **18** · Last updated: **December 19, 2026**
+Total tools: **465** · Categories: **18** · Last updated: **December 20, 2026**

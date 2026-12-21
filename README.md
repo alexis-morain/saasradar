@@ -429,10 +429,12 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [QuickBooks](https://www.saasradar.fr/en/quickbooks) - Intuit's leading accounting software. `Paid from $20/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [SeDomicilier](https://www.saasradar.fr/en/sedomicilier) - Fully online business domiciliation. `Paid from €11/month excl. VAT` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Shine](https://www.saasradar.fr/en/shine) - The French neobank for freelancers and small businesses. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
+- [Shine Facture](https://www.saasradar.fr/en/shine-facture) - Shine's quoting and invoicing software, free and usable without opening a business account. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Tolteck](https://www.saasradar.fr/en/tolteck) - Quotes and invoices for building trade professionals, one flat price. `Paid from €19/month excl. VAT` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Agicap](https://www.saasradar.fr/en/agicap) - Cash flow management for mid-market companies, quote-only pricing. `Custom pricing` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Contaro](https://www.saasradar.fr/en/contaro) - The Austrian invoicing and accounting software for freelancers, with an AI assistant. `Freemium` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Escrow.com](https://www.saasradar.fr/en/escrow-com) - The secure payment escrow service for transactions. `Custom pricing` `⭐ 6/10` `🇪🇺 GDPR`.
+- [Fiscus AI](https://www.saasradar.fr/en/fiscus-ai) - Turkish platform for pre-accounting, e-Fatura, and AI-assisted bank reconciliation, for small businesses. `Paid` `⭐ 6/10` `🆓 Trial`.
 - [Inklura](https://www.saasradar.fr/en/inklura) - The French modular management suite, from CRM to point of sale, sold by product and by tier. `Paid from €4/month per employee excl. VAT (HR), €9 for projects and documents` `⭐ 6/10` `🇪🇺 GDPR`.
 - [Popay](https://www.saasradar.fr/en/popay) - The payroll management software platform. `Custom pricing` `⭐ 6/10`.
 - [Travel Code](https://www.saasradar.fr/en/travel-code) - Business travel management with post-booking rate tracking. `Freemium` `⭐ 6/10` `🇪🇺 GDPR`.
@@ -552,4 +554,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **465** · Categories: **18** · Last updated: **December 20, 2026**
+Total tools: **467** · Categories: **18** · Last updated: **December 21, 2026**

@@ -383,6 +383,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 ## E-commerce & Online Sales
 
 - [Cal.com](https://www.saasradar.fr/en/cal-com) - Open source appointment scheduling, an alternative to Calendly. `Freemium` `⭐ 8/10` `🇪🇺 GDPR`.
+- [Printify](https://www.saasradar.fr/en/printify) - Print-on-demand connected to your store. `Freemium` `⭐ 8/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Shopify](https://www.saasradar.fr/en/shopify) - The all-in-one e-commerce platform of reference. `Paid from $39/month` `⭐ 8/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Tiime](https://www.saasradar.fr/en/tiime) - Invoicing and business banking for freelancers and small businesses. `Freemium` `⭐ 8/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [BigCommerce](https://www.saasradar.fr/en/bigcommerce) - The SaaS e-commerce platform for growing merchants. `Paid from $39/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
@@ -554,4 +555,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **467** · Categories: **18** · Last updated: **December 21, 2026**
+Total tools: **468** · Categories: **18** · Last updated: **December 22, 2026**

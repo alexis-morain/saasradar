@@ -399,12 +399,14 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Payoneer](https://www.saasradar.fr/en/payoneer) - Cross-border payments for freelancers and businesses. `Custom pricing` `⭐ 7/10` `🇪🇺 GDPR`.
 - [PayPal](https://www.saasradar.fr/en/paypal) - The online payment service and long-standing digital wallet. `Custom pricing` `⭐ 7/10` `🇪🇺 GDPR`.
 - [PrestaShop](https://www.saasradar.fr/en/prestashop) - The French open-source e-commerce solution. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
+- [Sellfy](https://www.saasradar.fr/en/sellfy) - Turnkey storefront for digital products, print on demand and subscriptions. `Paid` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Sendcloud](https://www.saasradar.fr/en/sendcloud) - Shipping platform for e-commerce merchants. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Simplybook.me](https://www.saasradar.fr/en/simplybook-me) - Online booking software for service providers. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Squarespace](https://www.saasradar.fr/en/squarespace) - The all-in-one design-focused website builder. `Paid from $16/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Upfluence](https://www.saasradar.fr/en/upfluence) - The influencer marketing platform for D2C brands. `Custom pricing` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Ad Turbo](https://www.saasradar.fr/en/ad-turbo) - The AI agent that runs your Google Ads campaigns around the clock. `Paid from $149/month` `⭐ 6/10` `🆓 Trial`.
 - [Cowork](https://www.saasradar.fr/en/cowork-app) - The Rennes-based management software for shared spaces: booking, payment, smart locks, and subscriptions. `Freemium` `⭐ 6/10` `🇪🇺 GDPR`.
+- [Ofisx Stock](https://www.saasradar.fr/en/ofisx) - A Turkish stock and customer account management app with barcode scanning, on web, Android, and iPhone. `Freemium` `⭐ 6/10`.
 - [Selki](https://www.saasradar.fr/en/selki) - Simple invoicing and quotes for French freelancers. `Freemium` `⭐ 6/10` `🇪🇺 GDPR`.
 - [Wave](https://www.saasradar.fr/en/wave) - Free accounting and invoicing, focused on the US and Canada. `Freemium` `⭐ 6/10` `🇪🇺 GDPR`.
 - [Stampezee](https://www.saasradar.fr/en/stampezee) - The digital loyalty card for local shops. `Custom pricing` `⭐ 5/10`.
@@ -555,4 +557,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **468** · Categories: **18** · Last updated: **December 22, 2026**
+Total tools: **470** · Categories: **18** · Last updated: **December 23, 2026**

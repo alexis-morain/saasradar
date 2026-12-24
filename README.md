@@ -233,6 +233,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [AppFlowy](https://www.saasradar.fr/en/appflowy) - The open source alternative to Notion, with local AI. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Capacities](https://www.saasradar.fr/en/capacities) - The visual workspace that organizes your ideas as objects. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Cerri](https://www.saasradar.fr/en/cerri) - The project and portfolio management platform for the enterprise. `Paid from $40/month` `⭐ 7/10` `🇪🇺 GDPR`.
+- [Certyneo](https://www.saasradar.fr/en/certyneo) - French e-signature software covering all three eIDAS levels, priced per plan instead of per user. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Coda](https://www.saasradar.fr/en/coda) - The all-in-one doc that blends text, spreadsheets, and apps. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Confluence](https://www.saasradar.fr/en/confluence) - Atlassian's team documentation workspace and wiki. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Copper](https://www.saasradar.fr/en/copper) - The CRM that lives inside Google Workspace. `Paid from $23/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
@@ -541,6 +542,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 
 - [Zotero](https://www.saasradar.fr/en/zotero) - The open-source, free reference management tool. `Freemium` `⭐ 8/10` `🇪🇺 GDPR`.
 - [Mendeley](https://www.saasradar.fr/en/mendeley) - Elsevier's reference manager and academic network. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
+- [Trainual](https://www.saasradar.fr/en/trainual) - Process documentation and internal team training. `Custom pricing` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Wecandoo](https://www.saasradar.fr/en/wecandoo) - The marketplace for craft workshops with real artisans. `Paid from €35/workshop` `⭐ 5/10` `🇪🇺 GDPR`.
 
 ## Website & SEO
@@ -557,4 +559,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **470** · Categories: **18** · Last updated: **December 23, 2026**
+Total tools: **472** · Categories: **18** · Last updated: **December 24, 2026**

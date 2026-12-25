@@ -380,6 +380,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Volza](https://www.saasradar.fr/en/volza) - Global trade import-export data. `Paid from $1,500/year` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Bluehost](https://www.saasradar.fr/en/bluehost) - The WordPress hosting recommended for getting started. `Paid from $3.99/month` `⭐ 6/10` `🇪🇺 GDPR`.
 - [Domain.com](https://www.saasradar.fr/en/domain-com) - US registrar and shared hosting provider, low introductory pricing and pricier renewals. `Paid from $2.99/month` `⭐ 6/10`.
+- [SendHQ](https://www.saasradar.fr/en/sendhq) - An email API for developers and AI agents, that sends, receives and tracks messages. `Paid from $9/month` `⭐ 6/10`.
 
 ## E-commerce & Online Sales
 
@@ -532,6 +533,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 ## Sales & CRM
 
 - [Anymail Finder](https://www.saasradar.fr/en/anymail-finder) - The B2B email finder that only charges for verified results. `Paid from €26/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
+- [Streak](https://www.saasradar.fr/en/streak) - The CRM that lives in Gmail. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 
 ## Security & Compliance
 
@@ -559,4 +561,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **472** · Categories: **18** · Last updated: **December 24, 2026**
+Total tools: **474** · Categories: **18** · Last updated: **December 25, 2026**

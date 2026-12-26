@@ -32,6 +32,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Le Chat (Mistral)](https://www.saasradar.fr/en/le-chat-mistral) - Mistral's AI assistant, renamed Mistral Vibe in May 2026. `Freemium` `⭐ 8/10` `🇪🇺 GDPR`.
 - [Ringover](https://www.saasradar.fr/en/ringover) - The French cloud phone system, with unlimited calls, IVR and AI agents included. `Paid from €19/user/month excl. VAT` `⭐ 8/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Salesforce](https://www.saasradar.fr/en/salesforce) - The leading enterprise CRM platform. `Paid from $25/month` `⭐ 8/10` `🇪🇺 GDPR` `🆓 Trial`.
+- [AdCreative.ai](https://www.saasradar.fr/en/adcreative) - AI-generated ad creatives and copy. `Paid from $39/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Alli AI](https://www.saasradar.fr/en/alli-ai) - On-page SEO automation at scale. `Paid from $169/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Amplemarket](https://www.saasradar.fr/en/amplemarket) - The all-in-one B2B sales prospecting platform. `Paid from $600/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [KrispCall](https://www.saasradar.fr/en/krispcall) - Cloud phone system for sales and support teams. `Paid from $12/month` `⭐ 7/10` `🇪🇺 GDPR`.
@@ -561,4 +562,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **474** · Categories: **18** · Last updated: **December 25, 2026**
+Total tools: **475** · Categories: **18** · Last updated: **December 26, 2026**

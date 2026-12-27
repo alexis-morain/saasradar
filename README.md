@@ -100,6 +100,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Profound](https://www.saasradar.fr/en/profound) - The enterprise AI visibility platform, with ten engines tracked, marketing agents and AI agent traffic analytics. `Custom pricing` `⭐ 6/10`.
 - [UptimeObserver](https://www.saasradar.fr/en/uptimeobserver) - Monitoring for websites, APIs, SSL certificates, and domains with alerts, free plan included. `Freemium` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Web CEO](https://www.saasradar.fr/en/web-ceo) - The all-in-one SEO suite for agencies and small businesses. `Paid from $37/month` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
+- [What's Trending](https://www.saasradar.fr/en/whats-trending) - The social listening tool that ties every trend to sourced public posts. `Freemium` `⭐ 6/10` `🆓 Trial`.
 - [Page Pulse](https://www.saasradar.fr/en/page-pulse) - Simplified web analytics, publisher hard to verify. `Freemium` `⭐ 5/10`.
 - [Sora](https://www.saasradar.fr/en/sora) - OpenAI's AI video generator, now built into ChatGPT. `Freemium` `⭐ 5/10` `🇪🇺 GDPR` `🆓 Trial`.
 
@@ -389,6 +390,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Printify](https://www.saasradar.fr/en/printify) - Print-on-demand connected to your store. `Freemium` `⭐ 8/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Shopify](https://www.saasradar.fr/en/shopify) - The all-in-one e-commerce platform of reference. `Paid from $39/month` `⭐ 8/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Tiime](https://www.saasradar.fr/en/tiime) - Invoicing and business banking for freelancers and small businesses. `Freemium` `⭐ 8/10` `🇪🇺 GDPR` `🆓 Trial`.
+- [Alidrop](https://www.saasradar.fr/en/alidrop) - Automated AliExpress dropshipping for Shopify. `Paid from $39/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [BigCommerce](https://www.saasradar.fr/en/bigcommerce) - The SaaS e-commerce platform for growing merchants. `Paid from $39/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Elfsight](https://www.saasradar.fr/en/elfsight) - Ready-made widgets for any website. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Flippa](https://www.saasradar.fr/en/flippa) - The marketplace for buying and selling online businesses. `Custom pricing` `⭐ 7/10` `🇪🇺 GDPR`.
@@ -562,4 +564,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **475** · Categories: **18** · Last updated: **December 26, 2026**
+Total tools: **477** · Categories: **18** · Last updated: **December 27, 2026**

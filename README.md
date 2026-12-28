@@ -429,6 +429,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [EBP](https://www.saasradar.fr/en/ebp) - French management software for small businesses, SMEs, and tradespeople. `Paid from €12.50/month excl. VAT` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Fygr](https://www.saasradar.fr/en/fygr) - Fygr is now Okimia: name change dates, checked pricing and what stays the same. `Paid from €69/month excl. VAT` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Henrri](https://www.saasradar.fr/en/henrri) - 100% free invoicing and quotes for freelancers. `Free` `⭐ 7/10` `🇪🇺 GDPR`.
+- [JD2M](https://www.saasradar.fr/en/jd2m) - Online LMNP accountant for furnished rentals. `Paid from €299/year` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Keobiz](https://www.saasradar.fr/en/keobiz) - The online chartered accounting firm for business owners and property investors. `Paid from €49/month excl. VAT` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Newbi](https://www.saasradar.fr/en/newbi) - The French quote, invoice and freelancer management software for small businesses, e-invoicing included. `Paid from €16.19/month incl. VAT, billed annually` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Obat](https://www.saasradar.fr/en/obat) - Quotes, invoices, and job site tracking for the building trade. `Paid from €25/month excl. VAT` `⭐ 7/10` `🆓 Trial`.
@@ -564,4 +565,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **477** · Categories: **18** · Last updated: **December 27, 2026**
+Total tools: **478** · Categories: **18** · Last updated: **December 28, 2026**

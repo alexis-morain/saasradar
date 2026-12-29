@@ -88,6 +88,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [SiteProfiler](https://www.saasradar.fr/en/siteprofiler) - A domain's SEO overview on one screen, by Mangools. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Sprout Social](https://www.saasradar.fr/en/sprout-social) - The US social media management platform for teams, from publishing to listening. `Paid from $79/user/month` `⭐ 7/10` `🆓 Trial`.
 - [WhatConverts](https://www.saasradar.fr/en/whatconverts) - Lead tracking and attribution for agencies and marketers. `Paid from $30/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
+- [AI for Database](https://www.saasradar.fr/en/ai-for-database) - The assistant that queries your databases in plain language, with dashboards and alerts. `Paid from $20/user/month` `⭐ 6/10`.
 - [Algomo](https://www.saasradar.fr/en/algomo) - Visitor identification and B2B outbound prospecting. `Paid from $200/month` `⭐ 6/10` `🇪🇺 GDPR`.
 - [Audit by BIW](https://www.saasradar.fr/en/audit-by-biw) - SEO and AI GEO audits in French, paid by usage in credits rather than by subscription. `Freemium` `⭐ 6/10`.
 - [Diginius](https://www.saasradar.fr/en/diginius) - Multichannel marketing analytics for agencies and businesses. `Paid from $75/month` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
@@ -300,6 +301,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Frase](https://www.saasradar.fr/en/frase) - The AI-assisted SEO writing tool. `Paid from $39/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Le Scribe Audio](https://www.saasradar.fr/en/le-scribe-audio) - AI audio and video transcription, with editable Word export and storage in France. `Paid` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Liflio AI](https://www.saasradar.fr/en/liflio-ai) - The Bordeaux platform that turns a product photo into flyers, posts and promotions for shops. `Paid from €29/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
+- [PDF Reader Pro](https://www.saasradar.fr/en/pdf-reader-pro) - A PDF reader and editor on five platforms, with AI and a lifetime license. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Pika](https://www.saasradar.fr/en/pika) - Simple, accessible AI generation of short videos. `Freemium` `⭐ 7/10`.
 - [Pippit AI](https://www.saasradar.fr/en/pippit-ai) - The creative agent of the CapCut ecosystem, producing marketing videos and visuals from a simple text prompt. `Freemium` `⭐ 7/10`.
 - [Riverside](https://www.saasradar.fr/en/riverside) - Recording, editing and publishing for podcasts, videos and webinars from one tool. `Paid from €24/month` `⭐ 7/10` `🆓 Trial`.
@@ -565,4 +567,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **478** · Categories: **18** · Last updated: **December 28, 2026**
+Total tools: **480** · Categories: **18** · Last updated: **December 29, 2026**

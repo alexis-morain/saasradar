@@ -162,6 +162,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Folk](https://www.saasradar.fr/en/folk) - The light, collaborative CRM, from a French company. `Paid from €22/member/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Freebe](https://www.saasradar.fr/en/freebe) - All-in-one management for French freelancers. `Paid from €12.50/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Freshsales](https://www.saasradar.fr/en/freshsales) - Freshworks's sales CRM with Freddy AI. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
+- [Freshservice](https://www.saasradar.fr/en/freshservice) - Freshworks' IT service management, comprehensive but billed per agent. `Paid` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Full Enrich](https://www.saasradar.fr/en/full-enrich) - Waterfall B2B contact enrichment. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Glide](https://www.saasradar.fr/en/glide) - The no-code app builder powered by your data. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Instantly](https://www.saasradar.fr/en/instantly) - Cold email at scale. `Paid from $37/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
@@ -567,4 +568,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **480** · Categories: **18** · Last updated: **December 29, 2026**
+Total tools: **481** · Categories: **18** · Last updated: **December 30, 2026**

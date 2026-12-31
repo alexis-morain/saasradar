@@ -263,6 +263,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Whereby](https://www.saasradar.fr/en/whereby) - Norwegian video conferencing in the browser, with a permanent room link. `Freemium` `⭐ 7/10` `🇪🇺 GDPR`.
 - [ChatGPT Agent (ex-Operator)](https://www.saasradar.fr/en/openai-operator) - OpenAI's browser agent, now folded into ChatGPT Agent. `Paid from $20/month (via ChatGPT Plus)` `⭐ 6/10` `🇪🇺 GDPR`.
 - [MyUniSpace](https://www.saasradar.fr/en/myunispace) - A French team suite that brings together projects, files, chat, calendar, and AI, hosted in Germany. `Freemium` `⭐ 6/10` `🇪🇺 GDPR`.
+- [Novastart](https://www.saasradar.fr/en/novastart) - An infinite-canvas operating system where your apps and AI agents work side by side. `Freemium` `⭐ 6/10`.
 - [QuickSigner](https://www.saasradar.fr/en/quicksigner) - Certified electronic signatures at an affordable price. `Freemium` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Team Pulse](https://www.saasradar.fr/en/team-pulse) - The project and CRM workspace, publisher hard to verify. `Freemium` `⭐ 5/10`.
 
@@ -505,6 +506,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Logic-Immo](https://www.saasradar.fr/en/logic-immo) - The French real estate portal oriented toward agencies and buyers. `Custom pricing` `⭐ 6/10` `🇪🇺 GDPR`.
 - [Makelead](https://www.saasradar.fr/en/makelead) - LinkedIn and X prospecting with AI-written posts, for independents and small teams. `Paid from €34.33 per month billed annually excl. VAT (€49 billed monthly)` `⭐ 6/10`.
 - [PAP](https://www.saasradar.fr/en/pap) - The peer-to-peer real estate site, without agencies. `Paid` `⭐ 6/10` `🇪🇺 GDPR`.
+- [SalesNavSplit](https://www.saasradar.fr/en/salesnavsplit) - LinkedIn Sales Navigator Core licenses at $50 a month, with a risk worth knowing. `Paid from $50/month` `⭐ 6/10`.
 - [Sendora](https://www.saasradar.fr/en/sendora) - A simple, affordable French emailing software for small businesses, associations, and independents. `Freemium` `⭐ 6/10` `🇪🇺 GDPR`.
 - [WiseStamp](https://www.saasradar.fr/en/wisestamp) - Email signature management for Google Workspace and Microsoft 365, with a base fee plus a price per employee. `Paid` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Premium Inboxes](https://www.saasradar.fr/en/premium-inboxes) - Ready-made mailbox reselling for cold email. `Paid from $3.50/mailbox` `⭐ 5/10`.
@@ -568,4 +570,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **481** · Categories: **18** · Last updated: **December 30, 2026**
+Total tools: **483** · Categories: **18** · Last updated: **December 31, 2026**

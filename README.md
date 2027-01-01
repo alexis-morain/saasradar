@@ -168,6 +168,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Instantly](https://www.saasradar.fr/en/instantly) - Cold email at scale. `Paid from $37/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Joiin](https://www.saasradar.fr/en/joiin) - Multi-entity financial consolidation, no spreadsheets. `Paid from $28/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Kartra](https://www.saasradar.fr/en/kartra) - The all-in-one platform for selling online. `Paid from $59/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
+- [La Growth Machine](https://www.saasradar.fr/en/la-growth-machine) - Multichannel outreach on LinkedIn, email, voice, and X, priced per sending identity with the team included. `Paid` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Lead Pages](https://www.saasradar.fr/en/lead-page) - The conversion-focused landing page builder. `Paid from $49/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Lemlist](https://www.saasradar.fr/en/lemlist) - Multichannel cold outreach centered on deliverability. `Paid from $55/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Lindy](https://www.saasradar.fr/en/lindy) - No-code AI agents that execute your tasks. `Paid from $49.99/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
@@ -570,4 +571,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **483** · Categories: **18** · Last updated: **December 31, 2026**
+Total tools: **484** · Categories: **18** · Last updated: **January 1, 2027**

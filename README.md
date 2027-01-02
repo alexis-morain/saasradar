@@ -189,6 +189,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Woodpecker.co](https://www.saasradar.fr/en/woodpecker) - Cold email and follow-up sequences, billed by usage. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [AISQ](https://www.saasradar.fr/en/aisq) - Squirrly's AI marketing infrastructure. `Freemium` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [IFTTT](https://www.saasradar.fr/en/ifttt) - The no-code automation tool linking your apps and connected devices. `Freemium` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
+- [Jobfinder AI](https://www.saasradar.fr/en/jobfinder-ai) - An AI agent that applies to job listings and writes to recruiters from your own mailbox. `Paid` `⭐ 6/10`.
 - [Leavo](https://www.saasradar.fr/en/leavo) - Leave and time management for teams. `Paid from $448/year` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Ma Formaliste](https://www.saasradar.fr/en/ma-formaliste) - Business legal formalities online, in France. `Custom pricing` `⭐ 6/10` `🇪🇺 GDPR`.
 - [Salesflow](https://www.saasradar.fr/en/salesflow) - LinkedIn and email outreach automation for teams. `Paid from $79/month` `⭐ 6/10` `🇪🇺 GDPR` `🆓 Trial`.
@@ -440,6 +441,7 @@ A curated directory of SaaS tools, independently reviewed and scored by [SaaS Ra
 - [Obat](https://www.saasradar.fr/en/obat) - Quotes, invoices, and job site tracking for the building trade. `Paid from €25/month excl. VAT` `⭐ 7/10` `🆓 Trial`.
 - [Odoo](https://www.saasradar.fr/en/odoo) - The open source business suite: CRM, sales, accounting, inventory, HR and projects under one subscription. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [Okimia](https://www.saasradar.fr/en/okimia) - The French cash management software for small businesses, formerly Fygr, with forecasting and listed prices. `Paid from €69/month excl. VAT` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
+- [Orus](https://www.saasradar.fr/en/orus) - Online business insurance for freelancers and small companies, certificate in under 3 minutes. `Custom pricing` `⭐ 7/10`.
 - [QuickBooks](https://www.saasradar.fr/en/quickbooks) - Intuit's leading accounting software. `Paid from $20/month` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
 - [SeDomicilier](https://www.saasradar.fr/en/sedomicilier) - Fully online business domiciliation. `Paid from €11/month excl. VAT` `⭐ 7/10` `🇪🇺 GDPR`.
 - [Shine](https://www.saasradar.fr/en/shine) - The French neobank for freelancers and small businesses. `Freemium` `⭐ 7/10` `🇪🇺 GDPR` `🆓 Trial`.
@@ -571,4 +573,4 @@ Want to add a tool? Submit it on [SaaS Radar](https://www.saasradar.fr/en/submit
 
 ## Stats
 
-Total tools: **484** · Categories: **18** · Last updated: **January 1, 2027**
+Total tools: **486** · Categories: **18** · Last updated: **January 2, 2027**
